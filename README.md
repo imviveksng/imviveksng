@@ -7,7 +7,7 @@
 
 ## 🙋‍♂️ About Me
 
-I'm a data-driven analyst with **1.5+ year of experience** building dashboards, automating reporting workflows, and turning raw operational data into actionable business insights. Currently working as an **MIS at Smith Structures (India) Pvt. Ltd.**, and pursuing my **MCA from Osmania University** to level up into Data Engineering.
+I'm a data-driven analyst with **2+ year of experience** building dashboards, automating reporting workflows, and turning raw operational data into actionable business insights. Currently working as an **MIS at Smith Structures (India) Pvt. Ltd.**, and pursuing my **MCA from Osmania University** to level up into Data Engineering.
 
 - 🔭 Currently building: enterprise reporting pipelines & Power BI dashboards  
 - 🌱 Learning: Data Engineering on Google Cloud & advanced DAX  
