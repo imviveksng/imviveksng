@@ -62,6 +62,26 @@ I'm a data-driven analyst with **2+ year of experience** building dashboards, au
 
 ## 📂 Featured Projects
 
+### 🛒 [Retail Sales Analytics & BI Platform](https://github.com/imviveksng/Retail-Sales-Analytics-BI-Platform)
+End-to-end retail analytics and business intelligence solution that transforms raw sales transaction data into actionable executive insights.
+
+**Pipeline Flow:**
+```
+Raw CSV Data → Python ETL Pipeline → PostgreSQL Star Schema → SQL Analytical View → Power BI Dashboard → Business Insights
+```
+
+**Key Features:**
+- Automated Python ETL & data validation pipeline
+- PostgreSQL star schema data warehouse
+- Centralized SQL analytical view & KPI reconciliation
+- Interactive Power BI dashboards with DAX measures
+- Revenue, gross profit, margin & AOV tracking
+- Time-trend, category, product & regional performance analysis
+
+`Python` `PostgreSQL` `Power BI` `DAX` `SQL` `Pandas` `NumPy` `SQLAlchemy` `psycopg`
+
+---
+
 ### 🏭 [Workforce Manufacturing Analytics Platform](https://github.com/imviveksng/workforce-manufacturing-analytics-platform)
 End-to-end enterprise analytics solution that transforms raw manufacturing data into actionable business insights.
 
