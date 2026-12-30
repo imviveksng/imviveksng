@@ -132,6 +132,12 @@ An interactive BI dashboard exploring water, gas and electricity consumption and
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=imviveksng&layout=compact&theme=github_dark&hide_border=true" height="160" alt="Most used languages" />
 </p>
 
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=imviveksng&color=0e75b6&style=flat&label=Profile+views" alt="Profile views" />
+</p>
+
 ## 🤝 Connect With Me
 
 I'm interested in opportunities involving data analytics, business intelligence, reporting automation and data engineering, including Hyderabad-based and remote roles.
