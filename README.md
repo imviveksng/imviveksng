@@ -125,18 +125,6 @@ An interactive BI dashboard exploring water, gas and electricity consumption and
 | Data Analytics & Visualization Job Simulation | Accenture | Sep 2024 |
 | [Python (Basic)](https://www.hackerrank.com/certificates/58f367f081a2) | HackerRank | Nov 2024 |
 
-## 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=imviveksng&show_icons=true&theme=github_dark&hide_border=true" height="160" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=imviveksng&layout=compact&theme=github_dark&hide_border=true" height="160" alt="Most used languages" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=imviveksng&color=0e75b6&style=flat&label=Profile+views" alt="Profile views" />
-</p>
 
 ## 🤝 Connect With Me
 
